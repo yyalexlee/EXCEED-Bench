@@ -1,0 +1,23 @@
+name: exceed-bench
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - numpy
+  - pandas
+  - scipy
+  - xarray
+  - netcdf4
+  - dask
+  - matplotlib
+  - seaborn
+  - cartopy
+  - pillow
+  - ipykernel        # run notebooks/quickstart.ipynb with this environment (VS Code / Jupyter)
+  - pip
+  - pip:
+      - properscoring
+      - python-pptx
+      # optional, only for GRIB / Zarr model inputs of CODES/2_model_conversion:
+      # - cfgrib
+      # - zarr

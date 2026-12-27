@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: "If you use EXCEED-Bench, please cite the dataset below, and acknowledge S2S and the original data providers (see DATA/README.md)."
+type: software
+title: "EXCEED-Bench: Extreme Climate Estimation & Evaluation Dataset and Benchmark over East Asia"
+version: "1.0"
+authors:
+  - family-names: Lee
+    given-names: Yun-Young
+    affiliation: APEC Climate Center
+    orcid: "https://orcid.org/0000-0002-6803-0455"
+license: MIT
+repository-code: "https://github.com/yyalexlee/EXCEED-Bench"
+abstract: >-
+  A benchmark for data-driven modeling of week-3 climate extremes (anomalous high temperature, heavy rainfall,
+  marine heatwaves) over East Asia: ready-to-use extreme-event data for training labels, a converter that brings any
+  model's forecasts to a common format, and an evaluation against operational dynamical models (ECMWF, ECCC, HMC, KMA).
+keywords:
+  - subseasonal forecast
+  - S2S
+  - climate extremes
+  - marine heatwave
+  - East Asia
+  - benchmark
+  - machine learning
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24461820
+    description: "Dataset on Zenodo (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.24461823
+    description: "Dataset on Zenodo, version 1 (used by code version 1.0)"
+preferred-citation:
+  type: data
+  title: "EXCEED-Bench: Extreme Climate Estimation & Evaluation Dataset and Benchmark over East Asia"
+  authors:
+    - family-names: Lee
+      given-names: Yun-Young
+      affiliation: APEC Climate Center
+      orcid: "https://orcid.org/0000-0002-6803-0455"
+  publisher:
+    name: Zenodo
+  year: 2026
+  doi: 10.5281/zenodo.24461820
+  url: "https://doi.org/10.5281/zenodo.24461820"
+references:
+  - type: article
+    title: "EastAsiaClimateExtremes: An AI-Ready Dataset of Weekly Atmospheric and Oceanic Extremes over East Asia for Subseasonal Prediction Research"
+    authors:
+      - family-names: Kim
+        given-names: Miae
+      - family-names: Lee
+        given-names: Yun-Young
+      - family-names: Chung
+        given-names: Uran
+    year: 2026
+    doi: 10.48550/arXiv.2609.08241
+    url: "https://arxiv.org/abs/2609.08241"
+    notes: "Predecessor of EXCEED-Bench; code at https://github.com/yyalexlee/EastAsiaClimateExtremes"
+  - type: data
+    title: "EastAsiaClimateExtremes data products"
+    authors:
+      - family-names: Kim
+        given-names: Miae
+      - family-names: Lee
+        given-names: Yun-Young
+      - family-names: Chung
+        given-names: Uran
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.22139821

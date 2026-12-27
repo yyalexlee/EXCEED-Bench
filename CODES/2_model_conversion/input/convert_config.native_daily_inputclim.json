@@ -1,0 +1,23 @@
+{
+  "model": "AI",
+  "files": "./CODES/2_model_conversion/input/AI_input_sst_daily_0.5deg_2025.nc",
+  "data_var": "sst_a",
+  "var": "sst",
+  "value_kind": "anomaly",
+  "clim_from": "input",
+  "clm_var": "clm",
+  "thr_var": "thr",
+  "time_mode": "valid",
+  "time_res": "weekly",
+  "week_start": "Thu",
+  "time_dim": "time",
+  "week_stamp": "start",
+  "valid_lead_days": 14,
+  "ens_dim": "number",
+  "lat_name": "lat",
+  "lon_name": "lon",
+  "regrid": "bilinear",
+  "sst_mask": "y",
+  "clim_units_in": "degC",
+  "clim_period": "1993-2016"
+}

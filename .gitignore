@@ -1,0 +1,20 @@
+# data and outputs are not tracked (large netCDF / figures); keep folder skeletons and READMEs
+DATA/*/*
+!DATA/*/README.md
+!DATA/README.md
+OUTPUTS/*
+!OUTPUTS/README.md
+!OUTPUTS/*/
+OUTPUTS/*/*
+!OUTPUTS/*/README.md
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# safety net: never track data files anywhere (also directly under DATA/ or in sub-folders)
+*.nc
+*.npy
+*.npz
+*.zip
