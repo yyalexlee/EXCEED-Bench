@@ -44,6 +44,13 @@ preferred-citation:
       given-names: Yun-Young
       affiliation: APEC Climate Center
       orcid: "https://orcid.org/0000-0002-6803-0455"
+    - family-names: Kim
+      given-names: Miae
+      affiliation: APEC Climate Center
+      orcid: "https://orcid.org/0000-0002-9805-7261"
+    - family-names: Chung
+      given-names: Uran
+      affiliation: APEC Climate Center
   publisher:
     name: Zenodo
   year: 2026

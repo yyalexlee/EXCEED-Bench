@@ -86,6 +86,6 @@ Extends [EastAsiaClimateExtremes](https://github.com/yyalexlee/EastAsiaClimateEx
 ## Citation and license
 - **Data** (Zenodo): CC BY-NC 4.0, see [`DATA/README.md`](DATA/README.md) for the sources and the required attribution.
 - **Code** (this repository): [MIT](LICENSE). The MIT license covers the code only; the data downloaded from Zenodo stay under CC BY-NC 4.0.
-- **Citation**: Lee, Yun-Young, EXCEED-Bench: Extreme Climate Estimation & Evaluation Dataset and Benchmark over East Asia,
+- **Citation**: Lee, Yun-Young, Miae Kim and Uran Chung, EXCEED-Bench: Extreme Climate Estimation & Evaluation Dataset and Benchmark over East Asia,
   version 1.0, Zenodo, https://doi.org/10.5281/zenodo.24461820, 2026. Please also acknowledge S2S and the original data providers.
   GitHub shows the same citation under "Cite this repository" ([`CITATION.cff`](CITATION.cff)).
